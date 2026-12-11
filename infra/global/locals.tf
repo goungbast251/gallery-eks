@@ -9,7 +9,7 @@ locals {
 
     owner    = "goungbast251"
     owner_id = "245877659"
-    
+
     # repo     = "gallery-ec2"
     # repo_id  = "0000000000"
   }
