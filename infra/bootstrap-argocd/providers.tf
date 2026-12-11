@@ -14,7 +14,7 @@ terraform {
 
   backend "s3" {
     # bucket       = "tf-core-gallery-tfstate-{UNIQUE-S3BUCKET-PREFIX}"
-    bucket       = "doloop-gallery-tfstate-kst18"
+    bucket       = "doloop-gallery-tfstate-kdt18"
     region       = "ap-northeast-2"
     encrypt      = true
     use_lockfile = true
