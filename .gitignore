@@ -1,6 +1,10 @@
 # Created by https://www.toptal.com/developers/gitignore/api/macos,java,python,node,visualstudiocode,intellij+all,eclipse,maven,gradle,nextjs,django,flask
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,java,python,node,visualstudiocode,intellij+all,eclipse,maven,gradle,nextjs,django,flask
 
+### Bootstrap ###
+**/bootstrap/
+**/bootstrap-argocd/
+
 ### Django ###
 *.log
 *.pot
